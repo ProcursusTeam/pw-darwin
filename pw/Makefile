@@ -3,7 +3,7 @@ STRIP           ?= aarch64-apple-darwin-strip
 LDID            ?= ldid
 CFLAGS          ?= -arch arm64  -isysroot /home/cameron/Documents/SDK/iPhoneOS14.3.sdk -miphoneos-version-min=13.0
 LDFLAGS         ?=
-PREFIX          ?= /usr
+PREFIX          ?= $(MEMO_PREFIX)$(MEMO_SUB_PREFIX)
 DESTDIR         ?=
 
 SRC := pw_utils.c \

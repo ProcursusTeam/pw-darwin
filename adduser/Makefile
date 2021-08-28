@@ -1,7 +1,7 @@
-PREFIX          ?= /usr
 DESTDIR         ?=
 MEMO_PREFIX     ?=
 MEMO_SUB_PREFIX ?= /usr
+PREFIX          ?= $(MEMO_PREFIX)$(MEMO_SUB_PREFIX)
 
 all: adduser rmuser
 
