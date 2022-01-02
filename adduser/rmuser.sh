@@ -35,7 +35,7 @@ MAILSPOOL="@MEMO_PREFIX@/var/mail"
 SIGKILL="-KILL"
 TEMPDIRS="@MEMO_PREFIX@/tmp @MEMO_PREFIX@/var/tmp"
 THISCMD=`@MEMO_PREFIX@@MEMO_SUB_PREFIX@/bin/basename $0`
-PWCMD="${PWCMD:-@MEMO_PREFIX@@MEMO_PREFIX@/sbin/pw}"
+PWCMD="${PWCMD:-@MEMO_PREFIX@@MEMO_SUB_PREFIX@/sbin/pw}"
 
 # err msg
 #	Display $msg on stderr.
