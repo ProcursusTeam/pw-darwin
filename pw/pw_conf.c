@@ -377,7 +377,7 @@ read_userconfig(char const * file)
 				break;
 			case _UC_EXPIRE:
 				if ((q = unquote(q)) != NULL) {
-					config.expire_days = strtonum(q, 0,
+					config.expire_days = strtounum(q, 0,
 					    INT_MAX, &errstr);
 					if (errstr)
 						warnx("Invalid expire days:"
@@ -386,7 +386,7 @@ read_userconfig(char const * file)
 				break;
 			case _UC_PASSWORD:
 				if ((q = unquote(q)) != NULL) {
-					config.password_days = strtonum(q, 0,
+					config.password_days = strtounum(q, 0,
 					    INT_MAX, &errstr);
 					if (errstr)
 						warnx("Invalid password days:"

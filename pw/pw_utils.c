@@ -45,7 +45,7 @@ pw_checkfd(char *nptr)
 
 	if (strcmp(nptr, "-") == 0)
 		return '-';
-	fd = strtonum(nptr, 0, INT_MAX, &errstr);
+	fd = strtounum(nptr, 0, INT_MAX, &errstr);
 	if (errstr != NULL)
 		errx(EX_USAGE, "Bad file descriptor '%s': %s",
 		    nptr, errstr);
